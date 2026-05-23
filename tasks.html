@@ -1,0 +1,337 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Tasks | Internship Tracker</title>
+
+    <!-- Bootstrap -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+    rel="stylesheet">
+
+    <!-- Bootstrap Icons -->
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <!-- Google Fonts -->
+    <link rel="preconnect"
+    href="https://fonts.googleapis.com">
+
+    <link rel="preconnect"
+    href="https://fonts.gstatic.com"
+    crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&family=Nunito:wght@300;400;600;700&display=swap"
+    rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet"
+    href="style.css">
+
+</head>
+
+<body>
+
+    <!-- SIDEBAR -->
+    <div class="sidebar">
+
+        <div>
+
+            <div class="logo-section">
+
+                <i class="bi bi-briefcase-fill"></i>
+
+                <h4>
+                    Internship Tracker
+                </h4>
+
+            </div>
+
+            <ul class="sidebar-menu">
+
+                <li>
+                    <a href="dashboard.html">
+
+                        <i class="bi bi-speedometer2"></i>
+                        Dashboard
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="intern.html">
+
+                        <i class="bi bi-person-workspace"></i>
+                        Internship
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="tasks.html"
+                    class="active">
+
+                        <i class="bi bi-list-check"></i>
+                        Tasks
+
+                    </a>
+                </li>
+
+                <li>
+                    <a href="about.html">
+
+                        <i class="bi bi-info-circle-fill"></i>
+                        About
+
+                    </a>
+                </li>
+
+            </ul>
+
+        </div>
+
+        <div>
+
+            <!-- DARK MODE -->
+            <button id="themeToggle"
+            class="theme-btn">
+
+                <i class="bi bi-moon-fill"></i>
+
+            </button>
+
+            <!-- LOGOUT -->
+            <a href="index.html"
+            class="logout-btn-sidebar">
+
+                <i class="bi bi-box-arrow-right"></i>
+                Logout
+
+            </a>
+
+        </div>
+
+    </div>
+
+    <!-- MAIN CONTENT -->
+    <div class="main-content">
+
+        <!-- HEADER -->
+        <div class="dashboard-header">
+
+            <h1>
+
+                Internship Tasks
+
+            </h1>
+
+            <p>
+
+                Monitor and complete
+                your assigned internship tasks.
+
+            </p>
+
+        </div>
+
+        <!-- TASK LIST -->
+        <div class="task-card mt-4">
+
+            <h3>
+
+                <i class="bi bi-check2-square"></i>
+                Weekly Task List
+
+            </h3>
+
+            <div class="table-responsive mt-3">
+
+                <table class="table align-middle">
+
+                    <thead>
+
+                        <tr>
+
+                            <th>No.</th>
+                            <th>Task</th>
+                            <th>Status</th>
+
+                        </tr>
+
+                    </thead>
+
+                    <tbody>
+
+                        <tr>
+
+                            <td>1</td>
+
+                            <td>
+
+                                Organize company
+                                documents
+
+                            </td>
+
+                            <td>
+
+                                <span class="badge bg-success">
+
+                                    Completed
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>2</td>
+
+                            <td>
+
+                                Update records
+                                database
+
+                            </td>
+
+                            <td>
+
+                                <span class="badge bg-warning text-dark">
+
+                                    In Progress
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>3</td>
+
+                            <td>
+
+                                File management
+                                training
+
+                            </td>
+
+                            <td>
+
+                                <span class="badge bg-success">
+
+                                    Completed
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+                        <tr>
+
+                            <td>4</td>
+
+                            <td>
+
+                                Prepare weekly
+                                report
+
+                            </td>
+
+                            <td>
+
+                                <span class="badge bg-danger">
+
+                                    Pending
+
+                                </span>
+
+                            </td>
+
+                        </tr>
+
+                    </tbody>
+
+                </table>
+
+            </div>
+
+        </div>
+
+        <!-- TIMELINE -->
+        <div class="timeline-card mt-4">
+
+            <h3>
+
+                <i class="bi bi-calendar2-week-fill"></i>
+                Task Timeline
+
+            </h3>
+
+            <ul class="timeline-list">
+
+                <li>
+
+                    Monday -
+                    Record organisation
+
+                </li>
+
+                <li>
+
+                    Tuesday -
+                    Database update
+
+                </li>
+
+                <li>
+
+                    Wednesday -
+                    Filing process
+
+                </li>
+
+                <li>
+
+                    Thursday -
+                    Documentation work
+
+                </li>
+
+                <li>
+
+                    Friday -
+                    Weekly report
+
+                </li>
+
+            </ul>
+
+        </div>
+
+        <!-- FOOTER -->
+        <footer class="footer mt-5">
+
+            <p>
+
+                © 2026 Internship Tracker |
+                Developed by Nuranis Zafiera
+
+            </p>
+
+        </footer>
+
+    </div>
+
+    <!-- SCRIPT -->
+    <script src="script.js"></script>
+
+</body>
+</html>
